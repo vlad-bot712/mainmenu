@@ -1,0 +1,144 @@
+/* Reset și setări de bază */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+#menuContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #10171d 0%, #071018 100%);
+}
+
+.left-bg {
+    position: absolute;
+    top: 300px;
+    left: 179px;
+    width: 329px;
+    height: 525px;
+    background: url("https://racerromania.sirv.com/paletob/info.png") no-repeat top left;
+    background-size: contain;
+
+}
+
+.inftx {
+    position: absolute;
+    top: 300px;
+    left: 779px;
+    width: 329px;
+    height: 525px;
+    background: url("https://racerromania.sirv.com/paletob/INFo text.png") no-repeat top left;
+    background-size: contain;
+}
+
+.setari {
+    position: absolute;
+    top: 375px;
+    left: 779px;
+    width: 260px;
+    height: 90px;
+    background: url("https://racerromania.sirv.com/paletob/setari.png") no-repeat top left;
+    background-size: contain;
+
+    cursor: pointer;
+    transition: background-image 0.15s;
+}
+
+.setari:hover {
+    background-image: url("https://racerromania.sirv.com/paletob/setarislc.png");
+}
+
+.meniufactiune {
+    position: absolute;
+    top: 375px;
+    left: 1050px;
+    width: 325px;
+    height: 90px;
+    background: url("https://racerromania.sirv.com/paletob/fac.png") no-repeat top left;
+    background-size: contain;
+   
+    cursor: pointer;
+}
+
+.shop {
+    position: absolute;
+    top: 480px;
+    left: 779px;
+    width: 330px;
+    height: 90px;
+    background: url("https://racerromania.sirv.com/paletob/shop.png") no-repeat top left;
+    background-size: contain;
+   
+    cursor: pointer;
+}
+
+.inv {
+    position: absolute;
+    top: 480px;
+    left: 1120px;
+    width: 255px;
+    height: 90px;
+    background: url("https://racerromania.sirv.com/paletob/inv.png") no-repeat top left;
+    background-size: contain;
+  
+    cursor: pointer;
+}
+
+.admin {
+    position: absolute;
+    top: 590px;
+    left: 779px;
+    width: 595px;
+    height: 91px;
+    background: url("https://racerromania.sirv.com/paletob/admin.png") no-repeat top left;
+    background-size: contain;
+  
+    cursor: pointer;
+}
+
+
+.setari {
+  transition: background-image 0.15s;
+}
+.setari:hover {
+  background-image: url("https://racerromania.sirv.com/paletob/setariselct.png");
+}
+
+.meniufactiune {
+  transition: background-image 0.15s;
+}
+.meniufactiune:hover {
+  background-image: url("https://racerromania.sirv.com/paletob/facselct.png");
+}
+
+.shop {
+  transition: background-image 0.15s;
+}
+.shop:hover {
+  background-image: url("https://racerromania.sirv.com/paletob/shopselct.png");
+}
+
+.inv {
+  transition: background-image 0.15s;
+}
+.inv:hover {
+  background-image: url("https://racerromania.sirv.com/paletob/invselct.png");
+}
+
+.admin {
+  transition: background-image 0.15s;
+}
+.admin:hover {
+  background-image: url("https://racerromania.sirv.com/paletob/adminselct.png");
+}
